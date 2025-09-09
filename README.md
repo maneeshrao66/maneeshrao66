@@ -23,8 +23,6 @@ A modern **analytics dashboard** built with **Angular 20** and **NgApexCharts**,
 - 🧩 Modular architecture with **standalone components**  
 - 🎨 Fully responsive UI with a clean design  
 
----
-
 #### 🔹 [Realtime Chat App]
 A **real-time chat system** using **Angular (frontend)** and **Node.js + Socket.IO (backend)**.  
 - 💬 1-to-1 and group chat functionality  
@@ -33,8 +31,6 @@ A **real-time chat system** using **Angular (frontend)** and **Node.js + Socket.
 - 🛡️ Secure login and JWT authentication  
 - 📱 Mobile-friendly design with Angular standalone components  
 
----
-
 #### 🔹 [Secure Auth System]
 A **robust authentication system** for Angular + Node.js apps.  
 - 🔑 Login, Register, Forgot Password, Reset Password flows  
@@ -42,9 +38,6 @@ A **robust authentication system** for Angular + Node.js apps.
 - 🔒 **CSRF protection** and **XSS sanitization**  
 - 📬 Email-based password recovery using Node.js + Nodemailer  
 - 🧩 Built as a **reusable template** for full-stack projects  
-
-### 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=maneeshrao&show_icons=true&theme=radical)
 
 ### 🌐 Connect with Me
 - 💼 [LinkedIn](https://www.linkedin.com/in/maneesh-rao-246b12a5/)  
